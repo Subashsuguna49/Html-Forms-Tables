@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables & Forms</title>
+</head>
+<body>
+    <!-- header-->
+    <header>
+        <h3>Students Registration Form</h3>
+    </header>
+
+    <!-- main content form-->
+    <main>
+        <form action="">
+        <label for="">Full Name:</label><br>
+        <input type="text" placeholder="Enter your name" required>
+        <br><br>
+
+        <label for="">Email:</label><br>
+        <input type="email" placeholder="Enter your email" required>
+        <br><br>
+
+        <label for="">Password:</label><br>
+        <input type="password" required>
+        <br><br>
+
+        <label for="">Gender:</label><br>
+        <label for="male"><input type="radio" name="gen" id="male" required>Male</label>
+        <label for="female"><input type="radio" name="gen" id="female" required>Female</label>
+        <br><br>
+
+       <label for="">Skills:</label><br>
+       <label for="html"><input type="checkbox" id="html" >HTML</label>
+       <label for="css"><input type="checkbox" id="css">CSS</label>
+       <label for="js"><input type="checkbox" id="js">JAVASCRIPT</label>
+       <br><br>
+
+       <label for="">Date oF Birth:</label><br>
+       <input type="date" required>
+       <br><br><br>
+
+       <button type="submit" >Register</button>
+       </form><br>
+       <hr>
+
+        <!--Table-->
+       <section>
+        <h2>Submitted Students (Dummy Data)</h2>
+
+        <table border="1px" cellpadding="10px">
+           <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Gender</th>
+            <th>Skills</th>
+            <th>DOB</th>
+           </tr>
+
+           <tr>
+            <td>Alice</td>
+            <td>alice@gmail.com</td>
+            <td>Femail</td>
+            <td>HTML.CSS</td>
+            <td>2002-05-10</td>
+           </tr>
+
+           <tr>
+            <td>Bob</td>
+            <td>bob@gmail.com</td>
+            <td>Male</td>
+            <td>JavaScript</td>
+            <td>2001-11-22</td>
+           </tr>
+
+        </table>
+       </section>
+
+    </main>
+</body>
+</html>
