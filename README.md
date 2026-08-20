@@ -15,6 +15,7 @@ A simple HTML project demonstrating **Forms and Tables** using semantic HTML str
 ## 🛠️ Technologies
 
 * HTML5
+* css
 
 ## 📚 Topics Covered
 
